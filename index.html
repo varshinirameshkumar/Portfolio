@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>Srivarshini R | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+    <!-- Cursor Blob -->
+    <div class="cursor-blob" id="cursorBlob"></div>
+
+    <!-- Floating Particles Background -->
+    <div class="particles" id="particles"></div>
+
+    <!-- ======= NAVBAR ======= -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a class="nav-brand" href="#home">
+                <span class="brand-dot"></span>Srivarshini
+            </a>
+            <ul class="nav-links">
+                <li><a class="nav-link" href="#home">Home</a></li>
+                <li><a class="nav-link" href="#about">About</a></li>
+                <li><a class="nav-link" href="#resume">Journey</a></li>
+                <li><a class="nav-link" href="#projects">Projects</a></li>
+                <li><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" title="Toggle Theme">
+                    <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#home" class="mobile-link">Home</a>
+            <a href="#about" class="mobile-link">About</a>
+            <a href="#resume" class="mobile-link">Journey</a>
+            <a href="#projects" class="mobile-link">Projects</a>
+            <a href="#contact" class="mobile-link">Contact</a>
+        </div>
+    </nav>
+
+    <!-- ======= HERO ======= -->
+    <header id="home" class="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="hero-container">
+            <div class="hero-text" data-animate="fadeInLeft">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Available for Opportunities
+                </div>
+                <h1 class="hero-title">
+                    Hi, I'm<br>
+                    <span class="name-gradient">Srivarshini R</span>
+                </h1>
+                <p class="hero-role">
+                    <span class="role-icon">✦</span>
+                    Java &amp; Full Stack Developer
+                </p>
+                <p class="hero-desc">
+                    Final-year CSE student at Knowledge Institute of Technology, Salem. I build high-performing applications, solve complex problems, and love blending code with creativity.
+                </p>
+                <div class="hero-btns">
+                    <a href="#resume" class="btn-primary-custom">
+                        View Journey
+                        <i class="bi bi-arrow-down-circle ms-2"></i>
+                    </a>
+                    <a href="assets/srivarshini_resume.pdf" download class="btn-outline-custom">
+                        Download CV
+                        <i class="bi bi-download ms-2"></i>
+                    </a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://www.linkedin.com/in/srivarshini-ramesh-kumar/" target="_blank" class="social-pill">
+                        <i class="bi bi-linkedin"></i> LinkedIn
+                    </a>
+                    <a href="https://github.com/varshinirameshkumar" target="_blank" class="social-pill">
+                        <i class="bi bi-github"></i> GitHub
+                    </a>
+                    <a href="mailto:srivarshinirameshkumar@gmail.com" class="social-pill">
+                        <i class="bi bi-envelope-fill"></i> Email
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image" data-animate="fadeInRight">
+                <div class="image-orbit">
+                    <div class="orbit-ring ring-1"></div>
+                    <div class="orbit-ring ring-2"></div>
+                    <div class="orbit-dot dot-1">☕</div>
+                    <div class="orbit-dot dot-2">💻</div>
+                    <div class="orbit-dot dot-3">🎨</div>
+                    <div class="orbit-dot dot-4">✨</div>
+                </div>
+                <div class="profile-wrapper">
+                    <img src="assets/Professional_Photo.png" alt="Srivarshini R" class="profile-photo" />
+                    <div class="photo-blob"></div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-hint">
+            <div class="scroll-line"></div>
+            <span>scroll</span>
+        </div>
+    </header>
+
+    <!-- ======= ABOUT / SKILLS ======= -->
+    <section id="about" class="section-about">
+        <div class="container-custom">
+            <div class="section-header" data-animate="fadeInUp">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Skills &amp; Expertise</h2>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card" data-animate="fadeInUp" style="--delay:0.1s">
+                    <div class="skill-icon">⚡</div>
+                    <h4>Languages</h4>
+                    <div class="skill-tags">
+                        <span>Java</span><span>Python</span><span>C</span><span>JavaScript</span><span>SQL</span>
+                    </div>
+                </div>
+                <div class="skill-card" data-animate="fadeInUp" style="--delay:0.2s">
+                    <div class="skill-icon">🌐</div>
+                    <h4>Web &amp; Frameworks</h4>
+                    <div class="skill-tags">
+                        <span>React.js</span><span>Node.js</span><span>Express.js</span><span>Spring Boot</span><span>HTML</span><span>CSS</span>
+                    </div>
+                </div>
+                <div class="skill-card" data-animate="fadeInUp" style="--delay:0.3s">
+                    <div class="skill-icon">🗄️</div>
+                    <h4>Databases</h4>
+                    <div class="skill-tags">
+                        <span>MySQL</span><span>MongoDB</span>
+                    </div>
+                </div>
+                <div class="skill-card" data-animate="fadeInUp" style="--delay:0.4s">
+                    <div class="skill-icon">🛠️</div>
+                    <h4>Core CS &amp; Tools</h4>
+                    <div class="skill-tags">
+                        <span>OOPs</span><span>DBMS</span><span>OS</span><span>CN</span><span>DSA</span><span>GitHub</span><span>VS Code</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Certifications -->
+            <div class="cert-strip" data-animate="fadeInUp" style="--delay:0.5s">
+                <div class="cert-header">
+                    <span class="section-tag">Certifications</span>
+                </div>
+                <div class="cert-scroll">
+                    <div class="cert-item"><i class="bi bi-patch-check-fill"></i> AWS Academy: Cloud Foundations</div>
+                    <div class="cert-item"><i class="bi bi-patch-check-fill"></i> AWS Academy: Machine Learning Foundations</div>
+                    <div class="cert-item"><i class="bi bi-patch-check-fill"></i> UiPath Robotic Process Automation (Foundation)</div>
+                    <div class="cert-item"><i class="bi bi-patch-check-fill"></i> NPTEL: Problem Solving in C</div>
+                    <div class="cert-item"><i class="bi bi-patch-check-fill"></i> NPTEL: Data Analytics with Python</div>
+                    <div class="cert-item"><i class="bi bi-patch-check-fill"></i> NPTEL: Software Testing</div>
+                    <div class="cert-item"><i class="bi bi-patch-check-fill"></i> NPTEL: Introduction to Industry 4.0 &amp; IoT</div>
+                    <div class="cert-item"><i class="bi bi-patch-check-fill"></i> HCL GUVI: Java Full Stack – Front End Development</div>
+                    <!-- Duplicate for infinite scroll -->
+                    <div class="cert-item"><i class="bi bi-patch-check-fill"></i> AWS Academy: Cloud Foundations</div>
+                    <div class="cert-item"><i class="bi bi-patch-check-fill"></i> AWS Academy: Machine Learning Foundations</div>
+                    <div class="cert-item"><i class="bi bi-patch-check-fill"></i> UiPath Robotic Process Automation (Foundation)</div>
+                    <div class="cert-item"><i class="bi bi-patch-check-fill"></i> NPTEL: Problem Solving in C</div>
+                    <div class="cert-item"><i class="bi bi-patch-check-fill"></i> NPTEL: Data Analytics with Python</div>
+                    <div class="cert-item"><i class="bi bi-patch-check-fill"></i> NPTEL: Software Testing</div>
+                    <div class="cert-item"><i class="bi bi-patch-check-fill"></i> NPTEL: Introduction to Industry 4.0 &amp; IoT</div>
+                    <div class="cert-item"><i class="bi bi-patch-check-fill"></i> HCL GUVI: Java Full Stack – Front End Development</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======= RESUME: EXPERIENCE + EDUCATION ======= -->
+    <section id="resume" class="section-resume">
+        <div class="container-custom">
+            <div class="section-header" data-animate="fadeInUp">
+                <span class="section-tag">My Journey</span>
+                <h2 class="section-title">Experience &amp; Education</h2>
+            </div>
+            <div class="timeline-grid">
+                <!-- Experience -->
+                <div class="timeline-col" data-animate="fadeInLeft">
+                    <h3 class="timeline-col-title">
+                        <i class="bi bi-briefcase-fill"></i> Experience
+                    </h3>
+                    <div class="timeline-track">
+                        <div class="tl-item">
+                            <div class="tl-marker">
+                                <div class="tl-dot"></div>
+                                <div class="tl-line"></div>
+                            </div>
+                            <div class="tl-card">
+                                <span class="tl-date">May – July 2025</span>
+                                <h5>Bluestock FinTech</h5>
+                                <p class="tl-role">Software Development Intern · Remote</p>
+                                <p class="tl-desc">Built responsive UIs with React.js and integrated backend APIs. Improved user dashboard performance by optimizing API calls — 15% faster.</p>
+                            </div>
+                        </div>
+                        <div class="tl-item">
+                            <div class="tl-marker">
+                                <div class="tl-dot"></div>
+                                <div class="tl-line"></div>
+                            </div>
+                            <div class="tl-card">
+                                <span class="tl-date">April – May 2025</span>
+                                <h5>Exposys Data Labs</h5>
+                                <p class="tl-role">Web Development Intern · Remote</p>
+                                <p class="tl-desc">Developed backend logic and fixed functional bugs, reducing error rate by 30%.</p>
+                            </div>
+                        </div>
+                        <div class="tl-item">
+                            <div class="tl-marker">
+                                <div class="tl-dot"></div>
+                            </div>
+                            <div class="tl-card">
+                                <span class="tl-date">Aug – Sept 2024</span>
+                                <h5>Imagecon Pvt. Ltd.</h5>
+                                <p class="tl-role">Full-Stack Intern · Salem</p>
+                                <p class="tl-desc">Contributed to MERN stack features in an Agile team setup.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Education -->
+                <div class="timeline-col" data-animate="fadeInRight">
+                    <h3 class="timeline-col-title">
+                        <i class="bi bi-mortarboard-fill"></i> Education
+                    </h3>
+                    <div class="timeline-track">
+                        <div class="tl-item">
+                            <div class="tl-marker edu">
+                                <div class="tl-dot"></div>
+                                <div class="tl-line"></div>
+                            </div>
+                            <div class="tl-card">
+                                <span class="tl-date tl-date-edu">2022 – 2026</span>
+                                <h5>B.E. (Hons.) CSE — CGPA 8.34</h5>
+                                <p class="tl-role">Knowledge Institute of Technology, Salem</p>
+                            </div>
+                        </div>
+                        <div class="tl-item">
+                            <div class="tl-marker edu">
+                                <div class="tl-dot"></div>
+                                <div class="tl-line"></div>
+                            </div>
+                            <div class="tl-card">
+                                <span class="tl-date tl-date-edu">2021 – 2022</span>
+                                <h5>HSC (XII) — 92%</h5>
+                                <p class="tl-role">St. Joseph's Mat. Hr. Sec. School, Salem</p>
+                            </div>
+                        </div>
+                        <div class="tl-item">
+                            <div class="tl-marker edu">
+                                <div class="tl-dot"></div>
+                            </div>
+                            <div class="tl-card">
+                                <span class="tl-date tl-date-edu">2019 – 2020</span>
+                                <h5>SSLC (X) — 81%</h5>
+                                <p class="tl-role">St. Joseph's Mat. Hr. Sec. School, Salem</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Achievements -->
+            <div class="achievements-row" data-animate="fadeInUp" style="--delay:0.3s">
+                <h3 class="ach-title"><i class="bi bi-stars"></i> Achievements &amp; Recognition</h3>
+                <div class="ach-grid">
+                    <div class="ach-card">
+                        <span class="ach-emoji">🥉</span>
+                        <p>3rd Place — Coding Contest</p>
+                        <small>Sona College of Technology</small>
+                    </div>
+                    <div class="ach-card">
+                        <span class="ach-emoji">🥇</span>
+                        <p>1st Place — Paper Presentation</p>
+                        <small>AVS Engineering College</small>
+                    </div>
+                    <div class="ach-card">
+                        <span class="ach-emoji">🏆</span>
+                        <p>Top 140 / 350 Teams</p>
+                        <small>HackFest'24</small>
+                    </div>
+                    <div class="ach-card">
+                        <span class="ach-emoji">🌟</span>
+                        <p>HSC Topper</p>
+                        <small>St. Joseph's School</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Leadership -->
+            <div class="leadership-row" data-animate="fadeInUp" style="--delay:0.4s">
+                <h3 class="ach-title"><i class="bi bi-people-fill"></i> Leadership &amp; Community</h3>
+                <div class="leadership-grid">
+                    <div class="lead-card">
+                        <div class="lead-icon">🤖</div>
+                        <div>
+                            <h5>UiPath Student Developer Team member</h5>
+                            <p>Conducted automation workshops, mentored peers, and organized technical bootcamps to spread RPA knowledge.</p>
+                        </div>
+                    </div>
+                    <div class="lead-card">
+                        <div class="lead-icon">🎨</div>
+                        <div>
+                            <h5>School Arts &amp; Crafts Club Leader</h5>
+                            <p>Led creative initiatives, coordinated drawing competitions, and fostered artistic expression across the school community.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======= PROJECTS ======= -->
+    <section id="projects" class="section-projects">
+        <div class="container-custom">
+            <div class="section-header" data-animate="fadeInUp">
+                <span class="section-tag">What I've Built</span>
+                <h2 class="section-title">Projects</h2>
+            </div>
+            <div class="project-search-wrap" data-animate="fadeInUp" style="--delay:0.1s">
+                <i class="bi bi-search search-icon-inner"></i>
+                <input type="text" id="projectSearch" class="project-search" placeholder="Search by tech — React, Spring Boot, MongoDB…" />
+            </div>
+            <div class="projects-grid" id="projectList">
+
+                <div class="project-card-wrap project-item" data-tech="java springboot springsecurity jwt react mongodb cybersecurity aes256 websocket saas">
+                    <a href="https://github.com/varshinirameshkumar/Whisper-Vault" target="_blank" class="project-card">
+                        <div class="project-card-glow"></div>
+                        <div class="project-number">01</div>
+                        <div class="project-tags">
+                            <span class="ptag ptag-java">Spring Boot</span>
+                            <span class="ptag ptag-react">React</span>
+                            <span class="ptag ptag-mongo">MongoDB</span>
+                        </div>
+                        <h4 class="project-name">WhisperVault</h4>
+                        <p class="project-desc">Secure Enterprise Ephemeral Messaging SaaS featuring AES-256 encryption, identity-first messaging, and a "Burn-on-Read" retrieval system with real-time WebSocket chat.</p>
+                        <div class="project-footer">
+                            <span class="project-link"><i class="bi bi-github"></i> View on GitHub</span>
+                            <i class="bi bi-arrow-up-right project-arrow"></i>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="project-card-wrap project-item" data-tech="java springboot react mysql stripe websockets jwt ecommerce payments">
+                    <a href="https://github.com/varshinirameshkumar/Pet_MarketPlace" target="_blank" class="project-card">
+                        <div class="project-card-glow"></div>
+                        <div class="project-number">02</div>
+                        <div class="project-tags">
+                            <span class="ptag ptag-java">Spring Boot</span>
+                            <span class="ptag ptag-react">React</span>
+                            <span class="ptag ptag-mysql">MySQL</span>
+                        </div>
+                        <h4 class="project-name">Pet Marketplace</h4>
+                        <p class="project-desc">Full-featured pet adoption platform with JWT security, Stripe payments integration, and real-time chat via WebSockets — built for a seamless adoption experience.</p>
+                        <div class="project-footer">
+                            <span class="project-link"><i class="bi bi-github"></i> View on GitHub</span>
+                            <i class="bi bi-arrow-up-right project-arrow"></i>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="project-card-wrap project-item" data-tech="html css javascript crud localstorage responsive vanilla">
+                    <a href="https://github.com/varshinirameshkumar/RecipeBookApp" target="_blank" class="project-card">
+                        <div class="project-card-glow"></div>
+                        <div class="project-number">03</div>
+                        <div class="project-tags">
+                            <span class="ptag ptag-html">HTML5</span>
+                            <span class="ptag ptag-css">CSS3</span>
+                            <span class="ptag ptag-js">JavaScript</span>
+                        </div>
+                        <h4 class="project-name">Recipe Book App</h4>
+                        <p class="project-desc">Responsive recipe manager with full add/edit/delete functionalities and client-side storage for seamless offline use.</p>
+                        <div class="project-footer">
+                            <span class="project-link"><i class="bi bi-github"></i> View on GitHub</span>
+                            <i class="bi bi-arrow-up-right project-arrow"></i>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ======= BEYOND CODE ======= -->
+    <section class="section-beyond">
+        <div class="container-custom">
+            <div class="beyond-card" data-animate="fadeInUp">
+                <div class="beyond-left">
+                    <span class="section-tag">Beyond the Code</span>
+                    <h2 class="beyond-title">Where Art Meets Tech</h2>
+                    <p class="beyond-desc">As a Freelance Realistic Portrait Artist, I've delivered 70+ commissioned artworks — blending technical precision with creative intuition. I speak <strong>Tamil</strong> and <strong>English</strong> fluently.</p>
+                    <div class="beyond-tags">
+                        <span>✏️ Sketching</span>
+                        <span>🖼️ Illustration</span>
+                        <span>🎨 Portraiture</span>
+                        <span>🚀 Entrepreneurship</span>
+                    </div>
+                </div>
+                <div class="beyond-right">
+                    <div class="stat-bubble">
+                        <span class="stat-num">70+</span>
+                        <span class="stat-label">Artworks</span>
+                    </div>
+                    <div class="art-deco">🎨</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======= SOFT SKILLS ======= -->
+    <section class="section-softskills">
+        <div class="container-custom">
+            <div class="section-header" data-animate="fadeInUp">
+                <span class="section-tag">Personality</span>
+                <h2 class="section-title">Soft Skills</h2>
+            </div>
+            <div class="softskills-flow" data-animate="fadeInUp" style="--delay:0.1s">
+                <span class="ss-pill">🧠 Analytical Thinking</span>
+                <span class="ss-pill">💡 Creative Problem Solving</span>
+                <span class="ss-pill">🤝 Team Collaboration</span>
+                <span class="ss-pill">💬 Communication</span>
+                <span class="ss-pill">🔍 Attention to Detail</span>
+                <span class="ss-pill">📋 Project Management</span>
+                <span class="ss-pill">⏰ Time Management</span>
+                <span class="ss-pill">🔄 Adaptability</span>
+                <span class="ss-pill">🔬 Research Skills</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======= CONTACT ======= -->
+    <section id="contact" class="section-contact">
+        <div class="container-custom">
+            <div class="contact-wrapper" data-animate="fadeInUp">
+                <div class="contact-left">
+                    <span class="section-tag">Let's Connect</span>
+                    <h2 class="contact-title">Get In Touch ✨</h2>
+                    <p class="contact-desc">Whether it's a job opportunity, collaboration, or just a friendly hello — I'd love to hear from you!</p>
+                    <div class="contact-info">
+                        <a href="mailto:srivarshinirameshkumar@gmail.com" class="contact-info-item">
+                            <i class="bi bi-envelope-heart-fill"></i>
+                            <span>srivarshinirameshkumar@gmail.com</span>
+                        </a>
+                        <a href="tel:+919791972211" class="contact-info-item">
+                            <i class="bi bi-telephone-fill"></i>
+                            <span>+91 97919 72211</span>
+                        </a>
+                        <div class="contact-info-item">
+                            <i class="bi bi-geo-alt-fill"></i>
+                            <span>Salem, Tamil Nadu, India</span>
+                        </div>
+                    </div>
+                    <div class="contact-socials">
+                        <a href="https://www.linkedin.com/in/srivarshini-ramesh-kumar/" target="_blank" class="c-social-btn">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/varshinirameshkumar" target="_blank" class="c-social-btn">
+                            <i class="bi bi-github"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-right">
+                    <div class="form-card">
+                        <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;" onload="if(typeof submitted !== 'undefined' && submitted) { showSuccess(); }"></iframe>
+                        <form id="contactForm" action="https://docs.google.com/forms/d/e/1FAIpQLSct_TzCpVdNc7ARN3nmzikMMbrS8NIFGSGDs8IvZYPqnx2FmQ/formResponse" method="POST" target="hidden_iframe" onsubmit="submitted=true;">
+                            <div class="form-group">
+                                <label>Your Name</label>
+                                <input type="text" name="entry.1593966319" placeholder="Srivarshini R" required />
+                            </div>
+                            <div class="form-group">
+                                <label>Email Address</label>
+                                <input type="email" name="entry.1909111247" placeholder="hello@example.com" required />
+                            </div>
+                            <div class="form-group">
+                                <label>Message</label>
+                                <textarea name="entry.644881062" placeholder="I'd love to connect…" rows="5" required></textarea>
+                            </div>
+                            <button class="btn-submit" type="submit">
+                                <span>Send Message</span>
+                                <i class="bi bi-send-fill ms-2"></i>
+                            </button>
+                        </form>
+                        <div id="formSuccess" class="success-toast d-none">
+                            <i class="bi bi-check-circle-fill"></i> Message sent! I'll get back to you soon ✨
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======= FOOTER ======= -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">Srivarshini R</div>
+            <p class="footer-tagline">Java &amp; Full Stack Developer · Salem, Tamil Nadu</p>
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/srivarshini-ramesh-kumar/" target="_blank"><i class="bi bi-linkedin"></i></a>
+                <a href="https://github.com/varshinirameshkumar" target="_blank"><i class="bi bi-github"></i></a>
+                <a href="mailto:srivarshinirameshkumar@gmail.com"><i class="bi bi-envelope-fill"></i></a>
+            </div>
+            <p class="footer-copy">© 2026 Srivarshini R · Crafted with ☕ &amp; 💻</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="backToTop" title="Back to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>
